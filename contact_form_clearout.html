@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <style>
+    body {{
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      background-color: #f4f4f4;
+    }}
+    form {{
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }}
+    input, textarea {{
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }}
+    button {{
+      background-color: #1E90FF;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }}
+  </style>
+</head>
+<body>
+  <form id="contact-form" method="POST" action="https://formsubmit.co/ehservicespro@gmail.com">
+    <input type="hidden" name="_captcha" value="false">
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" required>
+
+    <label for="phone">Phone</label>
+    <input type="tel" name="phone" id="phone" required pattern="\+?\d{10,15}" title="Enter a valid phone number">
+
+    <label for="message">Message</label>
+    <textarea name="message" id="message" rows="4" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <script id="clearout-js-widget" src="https://clearout.io/jswidget/aabe61fc709b84bcba182e39d5884cea" async></script>
+</body>
+</html>
